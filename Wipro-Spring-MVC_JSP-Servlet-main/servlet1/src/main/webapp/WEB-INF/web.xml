@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+
+    <display-name>Day 2</display-name>
+    
+    
+   
+    
+    
+    
+    <servlet>
+    <servlet-name>StudentServlet2</servlet-name>
+    <servlet-class>com.gl.servlet.StudentReader</servlet-class>
+     </servlet>
+     
+     <servlet-mapping>
+     <servlet-name>StudentServlet2</servlet-name>
+    <url-pattern>/student2</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+    <servlet-name>ProductServlet</servlet-name>
+    <servlet-class>com.gl.servlet.ProductServlet</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>ProductServlet</servlet-name>
+    <url-pattern>/product</url-pattern>
+     </servlet-mapping>
+     
+     
+      <servlet>
+    <servlet-name>MovieServlet</servlet-name>
+    <servlet-class>com.gl.servlet.Movie</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>MovieServlet</servlet-name>
+    <url-pattern>/movie</url-pattern>
+     </servlet-mapping>
+     
+      <servlet>
+    <servlet-name>ProductListServlet</servlet-name>
+    <servlet-class>com.gl.servlet.ProductViewServlet</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>ProductListServlet</servlet-name>
+    <url-pattern>/product-list</url-pattern>
+     </servlet-mapping>
+     
+     
+     <servlet>
+    <servlet-name>MovieViewServlet</servlet-name>
+    <servlet-class>com.gl.servlet.MovieViewServlet</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>MovieViewServlet</servlet-name>
+    <url-pattern>/movie-view</url-pattern>
+     </servlet-mapping>
+     
+     <servlet>
+    <servlet-name>ProductDeleteServlet</servlet-name>
+    <servlet-class>com.gl.servlet.ProductDeleteServlet</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>ProductDeleteServlet</servlet-name>
+    <url-pattern>/delete-product</url-pattern>
+     </servlet-mapping>
+     
+     
+      <servlet>
+    <servlet-name>ProductEditServlet</servlet-name>
+    <servlet-class>com.gl.servlet.ProductEdit</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>ProductEditServlet</servlet-name>
+    <url-pattern>/edit-product</url-pattern>
+     </servlet-mapping>
+     
+     
+      <servlet>
+    <servlet-name>ProductUpdateServlet</servlet-name>
+    <servlet-class>com.gl.servlet.ProductUpdate</servlet-class>
+     </servlet>
+     
+      <servlet-mapping>
+     <servlet-name>ProductUpdateServlet</servlet-name>
+    <url-pattern>/update-product</url-pattern>
+     </servlet-mapping>
+    
+    
+</web-app>

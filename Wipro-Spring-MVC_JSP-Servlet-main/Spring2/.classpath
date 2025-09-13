@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aop-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aop-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aop-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aspects-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aspects-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-aspects-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-beans-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-beans-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-beans-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-indexer-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-indexer-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-indexer-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-support-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-support-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-context-support-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-core-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-core-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-core-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-expression-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-expression-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-expression-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-instrument-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-instrument-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-instrument-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jcl-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jcl-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jcl-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jdbc-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jdbc-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jdbc-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jms-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jms-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-jms-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-messaging-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-messaging-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-messaging-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-orm-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-orm-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-orm-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-oxm-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-oxm-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-oxm-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-r2dbc-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-r2dbc-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-r2dbc-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-test-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-test-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-test-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-tx-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-tx-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-tx-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-web-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-web-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-web-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webflux-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webflux-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webflux-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webmvc-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webmvc-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-webmvc-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-websocket-5.3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-websocket-5.3.9-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Spring Jars/spring-websocket-5.3.9-sources.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/aspectjrt-1.6.1.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/aspectjweaver-1.6.6.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-aop-6.1.10.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-aspects-6.1.6.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-beans-6.1.1.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-context-6.1.21.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-core-6.1.0.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-expression-6.1.21.jar"/>
+	<classpathentry kind="lib" path="D:/spring6/spring-jcl-6.1.13.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
